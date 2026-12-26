@@ -1,0 +1,204 @@
+{
+ "slug": "perfect-smile-dental-shimla",
+ "name": "Perfect Smile Dental Clinic",
+ "short_name": "Perfect Smile",
+ "brand_mark": "P",
+ "tagline": "Dental Clinic · New Shimla",
+ "city": "Shimla",
+ "area": "B.C.S., New Shimla",
+ "state": "Himachal Pradesh",
+ "pincode": "171009",
+ "address": "Shanti Complex, below PNB Bank, Lane-1, Sector-1, B.C.S., New Shimla, Shimla, Himachal Pradesh 171009",
+ "landmark": "Below PNB Bank (formerly OBC), Lane-1, Sector-1, B.C.S.",
+ "phone_display": "0177 267 2583",
+ "phone_tel": "+911772672583",
+ "whatsapp": null,
+ "email": null,
+ "rating": 4.9,
+ "review_count": 871,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Perfect+Smile+Dental+Clinic+Shanti+Complex+New+Shimla",
+ "maps_embed": null,
+ "site_url": "https://perfect-smile-dental-shimla.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Saturday",
+   "time": "10:00 AM – 6:00 PM"
+  },
+  {
+   "days": "Sunday",
+   "time": "Closed"
+  }
+ ],
+ "hours_summary": "Mon–Sat 10 AM–6 PM · Sun closed · By appointment",
+ "open_hours": {
+  "1": [
+   [
+    10,
+    18
+   ]
+  ],
+  "2": [
+   [
+    10,
+    18
+   ]
+  ],
+  "3": [
+   [
+    10,
+    18
+   ]
+  ],
+  "4": [
+   [
+    10,
+    18
+   ]
+  ],
+  "5": [
+   [
+    10,
+    18
+   ]
+  ],
+  "6": [
+   [
+    10,
+    18
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Harpreet Singh Marjara",
+  "role": "Prosthodontist",
+  "qualifications": null,
+  "bio": [
+   "Dr. Harpreet Singh Marjara is a prosthodontist — a specialist in crowns, bridges, dentures and full-mouth rehabilitation — practising at Perfect Smile Dental Clinic in New Shimla, with 27 years in healthcare behind the practice.",
+   "Patients describe a thorough, methodical approach: detailed diagnosis, transparent explanation of the problem and its resolution, and treatment that is planned rather than rushed. The clinic works strictly by appointment, so your time in the chair is never hurried."
+  ],
+  "focus": [
+   "Crowns & Bridges",
+   "Dental Implants",
+   "Root Canal Treatment",
+   "Full-mouth Rehabilitation"
+  ]
+ },
+ "languages": [
+  "Hindi",
+  "English"
+ ],
+ "services_listed": [
+  "crowns-bridges",
+  "dental-implants",
+  "root-canal",
+  "cosmetic-smile-design",
+  "kids-dentistry",
+  "braces-aligners",
+  "dentures"
+ ],
+ "facilities": [
+  "Strictly appointment-based"
+ ],
+ "consult_fee": "₹1,000",
+ "accent": {
+  "accent": "#5f7a1e",
+  "accent_d": "#4a6116",
+  "accent_soft": "#eef3dd",
+  "ink": "#1c260a",
+  "ink_2": "#2b3a12",
+  "glow": "rgba(95,122,30,.22)"
+ },
+ "images": {
+  "hero": "3845763.jpg",
+  "about": "3845548.jpg",
+  "doctor": "4269370.jpg",
+  "gallery": [
+   "3845763.jpg",
+   "4269370.jpg",
+   "3845625.jpg",
+   "6809650.jpg",
+   "3881313.jpg",
+   "6627562.jpg",
+   "4269692.jpg",
+   "7788363.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "A perfect smile, planned properly",
+   "in *New Shimla*"
+  ],
+  "hero_sub": "Perfect Smile Dental Clinic, below PNB Bank in B.C.S. — prosthodontist-led care, strictly by appointment, rated 4.9 from 871 ratings. Crowns, implants and root canals done methodically, not hurriedly.",
+  "why_intro": "Twenty-seven years in healthcare and a 4.9 rating — Shimla families have trusted this Sector-1 clinic for a generation. Here is why.",
+  "why_points": [
+   [
+    "Prosthodontist-led care",
+    "Dr. Harpreet Singh Marjara specialises in crowns, bridges and rehabilitation — the work where planning decides how long it lasts."
+   ],
+   [
+    "Strictly by appointment",
+    "No crowded waiting room, no rushed chair time. Your slot is yours — patients say prior appointments save their working day."
+   ],
+   [
+    "Rated 4.9 from 871 ratings",
+    "One of New Shimla's highest-rated dental clinics on Justdial, praised for hygiene, diagnosis and transparency."
+   ],
+   [
+    "27 years in healthcare",
+    "Decades of Shimla smiles — patients return after ten years for the next crown because the first one is still doing its job."
+   ]
+  ],
+  "about_intro": "Perfect Smile Dental Clinic sits in Shanti Complex, below PNB Bank, Lane-1, Sector-1, B.C.S., New Shimla — an appointment-based practice built on methodical, specialist dentistry.",
+  "about_paras": [
+   "Some clinics compete on speed. Perfect Smile competes on planning. Led by prosthodontist Dr. Harpreet Singh Marjara, the clinic takes a thorough, detailed approach: accurate diagnosis first, then a transparent explanation of the problem and every realistic way to solve it.",
+   "That specialisation shows in the work patients write about — multiple root canals and crowns completed to a schedule, dental implants they are happy with, and families who have been coming for more than a decade. Preventive care, restorative treatment, cosmetic dentistry, orthodontics and children's dentistry round out the practice.",
+   "The clinic is strictly appointment-based, Monday to Saturday, 10 AM to 6 PM. Call 0177 267 2583 to reserve your slot — and expect to be seen on time, in a clinic patients call exceptionally clean and hygienic."
+  ],
+  "doctor_intro": "Dr. Harpreet Singh Marjara, prosthodontist — thorough, methodical, and transparent about every problem and its resolution.",
+  "journey_intro": "Appointment se final crown tak — yahan har step planned hota hai.",
+  "reviews_intro": "871 ratings, 4.9 average. Shimla ke patients apne shabdon mein.",
+  "location_note": "Shanti Complex, below PNB Bank, Lane-1, Sector-1, B.C.S., New Shimla — well connected to public transport. Tap Directions for the exact pin.",
+  "footer_about": "Perfect Smile Dental Clinic — Shanti Complex, below PNB Bank, New Shimla. Dr. Harpreet Singh Marjara, prosthodontist. By appointment, Mon–Sat.",
+  "cta_title": "Book your appointment in New Shimla",
+  "cta_sub": "Call 0177 267 2583 — Monday to Saturday, 10 AM–6 PM. Consultation ₹1,000.",
+  "seo_title": "Perfect Smile Dental Clinic, New Shimla — Dr. Harpreet Singh Marjara | 4.9★ (871 ratings)",
+  "seo_desc": "Perfect Smile Dental Clinic, Shanti Complex below PNB Bank, B.C.S., New Shimla. Prosthodontist Dr. Harpreet Singh Marjara. Crowns, implants, RCT. By appointment. Call 0177 267 2583."
+ },
+ "reviews": [
+  {
+   "name": "Sushma Thakur",
+   "stars": 5,
+   "treatment": "Root Canal Treatment",
+   "text": "I recently had the pleasure of being treated by Dr. Harpreet Singh Marjara at his Clinic Perfect Smile, and I'm completely satisfied. The clinic's meticulous hygiene standards also impressed me."
+  },
+  {
+   "name": "Priya",
+   "stars": 5,
+   "treatment": "General Dentistry",
+   "text": "Dr. Harpreet Singh is an excellent dentist and a thorough professional. He is very detailed and transparent in explaining the problems as also their resolution."
+  }
+ ],
+ "faqs": [
+  [
+   "Do I need an appointment?",
+   "Yes — Perfect Smile is a strictly appointment-based clinic. Call 0177 267 2583 to book; this keeps your waiting time near zero."
+  ],
+  [
+   "What is the consultation fee?",
+   "₹1,000, as listed on Justdial and Lybrate for Dr. Harpreet Singh Marjara."
+  ],
+  [
+   "Where is the clinic?",
+   "Shanti Complex, below PNB Bank, Lane-1, Sector-1, B.C.S., New Shimla, Shimla 171009. Older listings mention OBC Bank at the same spot."
+  ],
+  [
+   "What are the clinic hours?",
+   "Monday to Saturday, 10:00 AM–6:00 PM. Sunday closed."
+  ],
+  [
+   "Which treatments are offered?",
+   "Crowns and bridges, dental implants, root canal treatment, cosmetic and preventive dentistry, orthodontics and children's dentistry — suitability is confirmed after examination."
+  ]
+ ]
+}
